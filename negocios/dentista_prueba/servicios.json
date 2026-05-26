@@ -1,0 +1,26 @@
+[
+  {
+    "id": "limpieza",
+    "nombre": "Limpieza dental",
+    "duracion": 60,
+    "precio": "150 Bs"
+  },
+  {
+    "id": "extraccion",
+    "nombre": "Extracción",
+    "duracion": 45,
+    "precio": "200 Bs"
+  },
+  {
+    "id": "blanqueamiento",
+    "nombre": "Blanqueamiento",
+    "duracion": 90,
+    "precio": "400 Bs"
+  },
+  {
+    "id": "revision",
+    "nombre": "Revisión general",
+    "duracion": 30,
+    "precio": "80 Bs"
+  }
+]

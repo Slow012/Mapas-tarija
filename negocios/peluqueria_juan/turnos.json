@@ -1,0 +1,15 @@
+[
+  {
+    "id": "20260525-1330-59178806317",
+    "cliente_num": "59178806317",
+    "cliente_nom": "Mateo",
+    "servicio_id": "1",
+    "servicio": "Corte de cabello",
+    "duracion": 30,
+    "fecha": "2026-05-25",
+    "hora_inicio": "13:30",
+    "hora_fin": "14:00",
+    "estado": "cancelado",
+    "creado": "2026-05-23T18:11:44.794927"
+  }
+]

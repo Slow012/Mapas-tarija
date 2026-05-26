@@ -1,0 +1,7 @@
+[
+  {"id": "1", "nombre": "Corte de cabello",      "duracion": 30,  "precio": "50 Bs"},
+  {"id": "2", "nombre": "Corte y barba",          "duracion": 45,  "precio": "70 Bs"},
+  {"id": "3", "nombre": "Coloración completa",    "duracion": 90,  "precio": "200 Bs"},
+  {"id": "4", "nombre": "Mechas",                 "duracion": 120, "precio": "280 Bs"},
+  {"id": "5", "nombre": "Peinado",                "duracion": 45,  "precio": "80 Bs"}
+]

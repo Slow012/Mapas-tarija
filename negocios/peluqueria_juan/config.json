@@ -1,0 +1,8 @@
+{
+  "negocio_id":     "peluqueria_juan",
+  "nombre":         "Peluquería Juan",
+  "tipo":           "turnos",
+  "whatsapp":       "+59177700001",
+  "whatsapp_dueno": "+59177700002",
+  "activo":         true
+}
