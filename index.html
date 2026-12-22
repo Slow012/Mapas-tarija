@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B6B4A">
+<meta name="description" content="MicroRuta Tarija: qué micro tomar para llegar a donde vas en la ciudad de Tarija, Bolivia. Funciona sin internet.">
+<meta property="og:title" content="MicroRuta Tarija">
+<meta property="og:description" content="Qué micro tomar para llegar a donde vas en Tarija. Gratis y sin internet.">
+<meta property="og:type" content="website">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MicroRuta">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>MicroRuta Tarija</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="net">Sin internet · usando los datos guardados en este celular</div>
+<div id="map"></div>
+<div class="top">
+  <div class="search">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input id="q" type="search" placeholder="¿A dónde vas?" autocomplete="off" aria-label="Buscar destino">
+    <button id="clear" aria-label="Borrar">×</button>
+  </div>
+  <div class="sugg" id="sugg"></div>
+</div>
+<div class="toast" id="toast"></div>
+<button class="gps" id="gps" aria-label="Mi ubicación">
+  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="8.5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+</button>
+<section class="sheet" id="sheet">
+  <button class="handle" id="handle" aria-label="Mostrar u ocultar panel"></button>
+  <div class="body" id="body"></div>
+</section>
+
+<script src="vendor/leaflet.js"></script>
+<script src="lineas.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
